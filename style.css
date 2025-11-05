@@ -1,0 +1,22 @@
+body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at center, #0a0f24 0%, #000 100%);
+    font-family: sans-serif;
+}
+.clock-container{
+    width: 400px;
+    height: 200px;
+    border: white 3px solid;
+    border-radius: 20px;
+    text-align: center;
+    font-size: 65px;
+    color: white;
+    line-height: 200px;
+}
+.clockBlock{
+    text-align: center;
+}
